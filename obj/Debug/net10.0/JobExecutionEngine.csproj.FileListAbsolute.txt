@@ -1,0 +1,14 @@
+/home/tim/VS_Projects/JobExecutionEngine/bin/Debug/net10.0/JobExecutionEngine
+/home/tim/VS_Projects/JobExecutionEngine/bin/Debug/net10.0/JobExecutionEngine.deps.json
+/home/tim/VS_Projects/JobExecutionEngine/bin/Debug/net10.0/JobExecutionEngine.runtimeconfig.json
+/home/tim/VS_Projects/JobExecutionEngine/bin/Debug/net10.0/JobExecutionEngine.dll
+/home/tim/VS_Projects/JobExecutionEngine/bin/Debug/net10.0/JobExecutionEngine.pdb
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.GeneratedMSBuildEditorConfig.editorconfig
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.AssemblyInfoInputs.cache
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.AssemblyInfo.cs
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.csproj.CoreCompileInputs.cache
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.dll
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/refint/JobExecutionEngine.dll
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.pdb
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/JobExecutionEngine.genruntimeconfig.cache
+/home/tim/VS_Projects/JobExecutionEngine/obj/Debug/net10.0/ref/JobExecutionEngine.dll
