@@ -3,12 +3,10 @@ using JobInterface;
 public class JobQueue
 {
     private readonly Queue<IJob> jobs;
-    private readonly IDGenerator gen;
 
     public JobQueue()
     {
         jobs = new();
-        gen = new();
     }
 
     public void AddJob(IJob newJob)

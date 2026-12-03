@@ -1,6 +1,19 @@
-using System.Text;
 using JobInterface;
-
+public class MathJobCreator : JobFactory.JobCreator
+{
+    private readonly char operation;
+    private readonly double operand1, operand2;
+    public MathJobCreator(IJobGenerator gen, char operation, double operand1, double operand2) : base(gen)
+    {
+        this.operation = operation;
+        this.operand1 = operand1;
+        this.operand2 = operand2;
+    }
+    protected override IJob CreateJob()
+    {
+        return new MathJob(gen.NextId(), operation, operand1, operand2);
+    }
+}
 public class MathJob : IJob
 {
     public long JobId {get;}
@@ -8,8 +21,9 @@ public class MathJob : IJob
     private readonly double op1;
     private readonly double op2;
 
-    public MathJob(char op, double operand1, double operand2)
+    public MathJob(long id, char op, double operand1, double operand2)
     {
+        JobId = id;
         operation = op;
         op1 = operand1;
         op2 = operand2;
