@@ -1,23 +1,28 @@
-using JobInterface;
+using JobExecutionEngine.src.interfaces.IJob;
+using JobExecutionEngine.src.interfaces.Generator;
+using JobExecutionEngine.src.models.Factory;
 
-public abstract class PrintJobCreator : JobFactory.JobCreator
+namespace JobExecutionEngine.src.models.Job
 {
-    public PrintJobCreator(IJobGenerator gen) : base(gen) {}
-    protected override IJob CreateJob()
+    public abstract class PrintJobCreator : JobCreator
     {
-        return new PrintJob(gen.NextId());
+        public PrintJobCreator(IJobGenerator gen) : base(gen) {}
+        protected override IJob CreateJob()
+        {
+            return new PrintJob(gen.NextId());
+        }
     }
-}
-public class PrintJob : IJob
-{
-    public long JobId {get;}
-    public PrintJob(long id)
+    public class PrintJob : IJob
     {
-        JobId = id;
-        Console.WriteLine($"Job ID: {JobId}");
-    }
-    public void Execute()
-    {
-        Console.WriteLine("Hello from PrintJob.Execute!");
+        public long JobId {get;}
+        public PrintJob(long id)
+        {
+            JobId = id;
+            Console.WriteLine($"Job ID: {JobId}");
+        }
+        public void Execute()
+        {
+            Console.WriteLine("Hello from PrintJob.Execute!");
+        }
     }
 }
