@@ -23,6 +23,6 @@ public class JobQueue
     // be chagned when jobs can run concurrently, and will require the specific job or job ID
     public void FinishJob()
     {
-        
+
     }
 }

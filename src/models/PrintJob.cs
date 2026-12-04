@@ -1,12 +1,12 @@
 using JobExecutionEngine.src.interfaces.IJob;
-using JobExecutionEngine.src.interfaces.Generator;
+using JobExecutionEngine.src.models.Generator;
 using JobExecutionEngine.src.models.Factory;
 
 namespace JobExecutionEngine.src.models.Job
 {
     public abstract class PrintJobCreator : JobCreator
     {
-        public PrintJobCreator(IJobGenerator gen) : base(gen) {}
+        public PrintJobCreator(JobIdGenerator gen) : base(gen) { }
         protected override IJob CreateJob()
         {
             return new PrintJob(gen.NextId());
@@ -14,7 +14,7 @@ namespace JobExecutionEngine.src.models.Job
     }
     public class PrintJob : IJob
     {
-        public long JobId {get;}
+        public long JobId { get; }
         public PrintJob(long id)
         {
             JobId = id;

@@ -1,7 +1,8 @@
-namespace JobExecutionEngine.src.interfaces.IJob {
+namespace JobExecutionEngine.src.interfaces.IJob
+{
     public interface IJob
     {
-        public long JobId {get; }
+        public long JobId { get; }
         void Execute();
     }
 }

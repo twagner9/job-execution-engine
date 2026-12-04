@@ -1,5 +1,5 @@
 using JobExecutionEngine.src.interfaces.IJob;
-using JobExecutionEngine.src.interfaces.Generator;
+using JobExecutionEngine.src.models.Generator;
 using JobExecutionEngine.src.models.Factory;
 
 namespace JobExecutionEngine.src.models.Job
@@ -8,7 +8,7 @@ namespace JobExecutionEngine.src.models.Job
     {
         private readonly char operation;
         private readonly double operand1, operand2;
-        public MathJobCreator(IJobGenerator gen, char operation, double operand1, double operand2) : base(gen)
+        public MathJobCreator(JobIdGenerator gen, char operation, double operand1, double operand2) : base(gen)
         {
             this.operation = operation;
             this.operand1 = operand1;
@@ -21,7 +21,7 @@ namespace JobExecutionEngine.src.models.Job
     }
     public class MathJob : IJob
     {
-        public long JobId {get;}
+        public long JobId { get; }
         private readonly char operation;
         private readonly double op1;
         private readonly double op2;
@@ -37,11 +37,11 @@ namespace JobExecutionEngine.src.models.Job
         public void Execute()
         {
             double result = 0.0;
-            switch(operation)
+            switch (operation)
             {
                 case '+':
                     result = op1 + op2;
-                    break; 
+                    break;
                 case '-':
                     result = op1 - op2;
                     break;

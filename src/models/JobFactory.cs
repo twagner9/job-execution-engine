@@ -4,7 +4,7 @@ using JobExecutionEngine.src.interfaces.Generator;
 using JobExecutionEngine.src.interfaces.IJob;
 
 namespace JobExecutionEngine.src.models.Factory
-{    
+{
     public abstract class JobCreator
     {
         protected IJobGenerator gen;
